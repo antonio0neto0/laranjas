@@ -1,0 +1,9 @@
+meu_app
+│
+├── main.py              # Aqui fica a interface principal
+├── janela_criacao       # endre cria a planinha
+├── planilha_manager.py  # Gerenciador da planilha
+├── registro_manut.py    # Janela de registro de manutenções
+├── exportar_pdf.py      # Janela de escolha de data e exportação PDF
+├── utils.py             # icone
+└── laranja.ico          # Ícone do app
